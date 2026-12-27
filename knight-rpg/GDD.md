@@ -6,7 +6,7 @@
 |---|---|
 | Document type | Game Design Document (GDD) |
 | Working title | Untitled Knight RPG |
-| Version | 0.1 — Concept Draft |
+| Version | 0.2 — Combat, aura and village decisions |
 | Status | Pre-production / concept definition |
 | Last updated | 27 December 2026 |
 | Target platform | Roblox |
@@ -76,7 +76,9 @@ The world is shared with other players and populated by authored NPCs, establish
 - **Structure:** Persistent player progression across sessions, with players sharing server instances and interacting with both players and authored NPC content.
 - **Visual direction:** Stylized medieval fantasy.
 
-**TBD:** Camera perspective, supported input devices, target audience, session size, and detailed platform-performance targets.
+**CONFIRMED:** Mobile is the first target device.
+
+**TBD:** Camera perspective, other supported devices, target audience, session size, and detailed platform-performance targets.
 
 ## 1.4 Core player promise
 
@@ -203,13 +205,19 @@ The village provides early opportunities to practise, earn money, and deal with 
 
 These are examples of the intended early-game activity mix, not a complete mission list.
 
-**TBD:** Starting equipment, starting funds, initial combat capability, tutorial structure, and the exact threshold for becoming a capable fighter.
+**CONFIRMED:** The tutorial gives the player a wooden training sword. A real sword has to be earned.
+
+**TBD:** Starting funds, initial combat capability, and the rest of the tutorial.
 
 ## 5.3 Becoming a capable fighter
 
-After sufficient development, the player reaches a level of fighting competence at which more advanced opportunities become available. This is a qualitative milestone in the current concept; no numerical level or stat threshold has been specified.
+After sufficient development, the player reaches a level of fighting competence at which more advanced opportunities become available. **CONFIRMED:** The player becomes a capable fighter by beating the head guard in a spar.
 
 At this stage, the player may pursue mercenary work, attract attention from royalty, or continue independently.
+
+### Physical growth
+
+**CONFIRMED:** There are no character levels. Health and stamina grow through physical training, which everyone can access, up to a cap that no one can exceed.
 
 ## 5.4 Knight path
 
@@ -301,7 +309,15 @@ Aura is a supernatural energy that a character may awaken and develop. It is not
 
 **CONFIRMED:** Aura can awaken through combat. The breakthrough is random, and the awakening unlocks the character's core, which allows the character to generate and store aura.
 
-The exact chance, eligibility conditions, and safeguards around random awakening are **TBD**.
+**CONFIRMED awakening rules:**
+
+- **Eligibility:** A combined score of damage dealt, damage taken, spars and kills must reach a threshold. This requires fighting different opponents and taking damage.
+- **Anti-farming:** Each repeat fight against the same opponent counts for less, down to zero for the day.
+- **The roll:** Once eligible, the hit that drops the player to 0 health in a real fight has a 50% chance to awaken aura. Spars add to the score but never roll.
+- **Breakthrough:** On success the player survives with 10 seconds of maximum aura, showing how strong they can become. When it ends they drop into the downed state.
+- **After:** The aura stays unlocked, even if the player is then finished.
+
+**TBD:** Score threshold and weighting.
 
 ## 6.2 Core
 
@@ -311,7 +327,9 @@ The core is the character's internal source and storage structure for aura.
 - It stores the aura a character can use.
 - Core size determines aura capacity: a larger core can hold more aura.
 
-The visual representation, growth rules, and whether core size can change over time are **TBD**.
+**CONFIRMED:** Capacity grows after awakening (see 6.7).
+
+**TBD:** The visual representation of the core.
 
 ## 6.3 Aura properties
 
@@ -367,7 +385,39 @@ Aura becomes stronger and more useful through fighting, development, control pra
 
 A veteran may have a more developed core, greater capacity, stronger pressure, better control, and more refined aura. The intended difference is substantial, while still leaving room for skill and tactical decisions by the player.
 
-**TBD:** Whether aura properties grow through use, training tasks, milestones, deliberate practice, or a combination of methods; whether awakening can fail; and how the system prevents excessive grinding or luck-based frustration.
+**CONFIRMED:** Each property grows from its own use:
+
+| Property | Grows by |
+|---|---|
+| Capacity | Spending aura |
+| Density / pressure | Taking hits while aura is active |
+| Control / output | Landing aura attacks |
+| Polishing | Meditation |
+
+**TBD:** Growth rates, maximum values, and limits against grinding.
+
+## 6.8 Aura use and regeneration
+
+**CONFIRMED:**
+
+- Aura regenerates more slowly while active.
+- Aura attacks drain it.
+- It does not regenerate at all during PvP.
+
+**TBD:** Regeneration rates and attack costs.
+
+## 6.9 Mastery: becoming one with the weapon
+
+**CONFIRMED:**
+
+- Requires every aura property to be maxed, including polishing.
+- The master can create a weapon purely from aura, at no cost.
+- Aura is always on and regenerates at the normal (inactive) rate, still not during PvP.
+- Aura attacks cost less.
+- The aura weapon has a small damage bonus.
+- The aura weapon fades when aura reaches zero.
+
+**TBD:** Exact damage bonus (suggested: about 15%) and cost reduction.
 
 ---
 
@@ -387,7 +437,16 @@ Different weapon categories should feel distinct through their handling and avai
 
 The sword is the current example: it may support attacks such as broad or vertical slashes and attacks from different angles. This is an illustration of weapon-specific attack variety, not a final move list.
 
-**TBD:** Complete weapon roster, weapon statistics, attack input model, animation requirements, defensive actions, stamina rules, hit detection, recovery windows, and weapon balancing.
+**CONFIRMED:**
+
+- The first release and prototype use the sword only. Other weapons come later.
+- Combat is designed for mobile first.
+- Attacks are direction-based.
+- Defensive actions are block, parry and dodge.
+
+**PROPOSAL:** Hold the attack button and drag to choose left slash, right slash, overhead or thrust, so attacking does not clash with camera swipes. Blocking stops most frontal damage and drains stamina, parrying is a tap just before the hit that staggers the attacker, and dodging costs stamina.
+
+**TBD:** Weapon statistics, animation requirements, stamina values, hit detection, recovery windows, and balancing.
 
 ## 7.3 No traditional skill tree
 
@@ -418,7 +477,29 @@ Aura should amplify the combat system, not turn every weapon into the same gener
 - The difference between a new aura user and a veteran aura user should come from several properties, not a single level number.
 - Weapon identity should remain readable after aura is introduced.
 
-**TBD:** Defeat rules, respawn, injury, item loss, safe areas, PvP consent or restrictions, anti-griefing rules, and the consequences of attacking neutral NPCs.
+**TBD:** Item loss and the consequences of attacking neutral NPCs. Defeat and PvP rules are in 7.6 and 7.7.
+
+## 7.6 Downed state and defeat
+
+**CONFIRMED:**
+
+- At 0 health a player drops to the floor, where anyone can finish them.
+- If nobody finishes them within 30 seconds, they get up with low health.
+- A finished player respawns and loses some fame and money. A downed player who gets up loses neither.
+- One defeat takes at most 5% of carried money and a small amount of fame.
+- One player can take from the same victim only once a day.
+
+**PROPOSAL:** Spars and training cost nothing, and fame and money never go below zero.
+
+## 7.7 PvP rules
+
+**CONFIRMED:**
+
+- PvP is allowed everywhere outside towns.
+- Inside towns there is no open PvP, only duels.
+- New players are protected until they reach a set fame level. Protection ends early if they attack someone.
+
+**TBD:** The protection threshold.
 
 ---
 
@@ -684,7 +765,7 @@ Suggested contents:
 
 1. One village environment and a small surrounding area.
 2. A persistent player character with basic progression data.
-3. One basic weapon with a small set of distinct attack behaviours.
+3. The sword, with direction-based attacks, block, parry and dodge, on mobile.
 4. A training interaction and a sparring NPC.
 5. One short local mission chain, including an NPC whose interaction state changes after the player attacks them.
 6. A first pass at fame and morality tracking.
@@ -738,9 +819,9 @@ This section identifies areas that could weaken the experience if left unresolve
 
 ## 15.1 Random aura awakening
 
-**Risk:** If awakening is entirely random without clear eligibility or a reasonable expectation of progress, players may experience the system as arbitrary or unfair.
+**Risk:** Even with an eligibility score, a 50% roll can feel unlucky, and players may try to force it by losing on purpose.
 
-**Validation question:** What does a player need to do to become eligible for a breakthrough, and how can the game make the opportunity feel earned without making the result feel guaranteed or meaningless?
+**Validation question:** Is the score threshold hard to farm, and does a failed roll still feel like progress?
 
 ## 15.2 Player skill versus character power
 
@@ -776,7 +857,7 @@ This section identifies areas that could weaken the experience if left unresolve
 
 **Risk:** Player-driven wars and unrestricted aggression can disrupt players who are trying to explore, train, or complete missions.
 
-**Validation question:** What protections, boundaries, or opt-in rules should govern PvP and large player conflicts?
+**Validation question:** Are new-player protection and the loss limits enough when PvP is allowed everywhere outside towns, especially against groups?
 
 ---
 
@@ -788,38 +869,26 @@ The following questions are intentionally left unanswered. They should be decide
 
 - What is the final game title?
 - What is the target audience and intended session length?
-- What camera perspective and control model will the game use?
+- What camera perspective will the game use?
 - What is the intended server population?
 - What is the intended minimum playable release?
 
 ## 16.2 Character and progression
 
-- What attributes exist besides aura properties?
-- Is there a conventional character level, or is progression entirely skill- and milestone-based?
-- What is the exact threshold for becoming a capable fighter?
 - Can players change between mercenary and traveller freely?
 - Can a former knight return to royal service?
 - Can players found or lead factions, companies, or other organisations?
 
 ## 16.3 Combat
 
-- What weapons are available at launch?
-- How are attacks selected and performed by the player?
-- What defensive actions exist?
-- Are there stamina, posture, balance, or other combat resources?
-- What happens when a character is defeated?
-- What are the rules for player-versus-player combat?
+- What are the stamina values, and are there other combat resources such as posture?
 - How are neutral NPC attacks handled beyond the temporary mission refusal example?
 
 ## 16.4 Aura
 
-- What conditions make a character eligible for awakening?
-- What determines the random breakthrough chance?
 - Can a character awaken aura only once?
-- Can the core grow after awakening?
-- How do capacity, density/pressure, control/output, and polishing improve?
-- What are the limits and costs of aura use?
-- How do knight and mercenary training methods differ?
+- What are the aura regeneration rates and attack costs?
+- How do knight and mercenary training methods differ, now that properties grow through use?
 - How does a traveller discover aura without formal instruction?
 
 ## 16.5 World and content
@@ -846,7 +915,6 @@ The following questions are intentionally left unanswered. They should be decide
 
 - How are player groups and factions represented?
 - How are player wars declared, joined, and ended?
-- What safe areas or protections exist?
 - How is cheating or exploit abuse handled?
 - What data must be saved, and how are save failures handled?
 - What is the intended update and live-event cadence?
@@ -878,6 +946,8 @@ The following questions are intentionally left unanswered. They should be decide
 | Traveller | A player who remains independent and is not required to join a formal path |
 | Fame | A measure of how widely the character is known |
 | Morality meter | A system tracking the moral quality of the player's actions |
+| Downed | The state at 0 health, in which a player can be finished |
+| Aura weapon | A weapon made of aura, available after full mastery |
 | Session state | Temporary state that belongs to the current server session rather than the player's long-term character record |
 
 ---
@@ -887,6 +957,7 @@ The following questions are intentionally left unanswered. They should be decide
 | Version | Date | Changes |
 |---|---|---|
 | 0.1 | 27 Dec 2026 | Initial concept GDD based on the creator's current description. Records the world structure, life paths, aura system, combat philosophy, NPC approach, multiplayer model, and open design questions. |
+| 0.2 | 27 Dec 2026 | Added decisions on mobile-first direction-based combat, sword-only launch, downed state and loss limits, PvP zones, aura awakening, growth, regeneration and mastery, starting sword, physical growth and the capable-fighter test. |
 
 ---
 
