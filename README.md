@@ -7,6 +7,7 @@ Storage for project documents, so the latest version is always here instead of i
 | Project | Document | Version | Updated |
 |---|---|---|---|
 | Untitled Knight RPG (Roblox) | [Game Design Document](knight-rpg/GDD.md) | 0.2 | 27 Dec 2026 |
+| Untitled Knight RPG (Roblox) | [Village prototype plan](knight-rpg/PROTOTYPE.md) | 0.1 | 27 Dec 2026 |
 
 ## How it's organised
 
