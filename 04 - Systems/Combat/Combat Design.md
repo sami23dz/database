@@ -19,10 +19,11 @@ The sword is the current example: it may support broad or vertical slashes and a
 - Combat is designed mobile-first.
 - Attacks are direction-based.
 - Defensive actions are block, parry and dodge.
+- Dodging and attacks do not consume stamina.
 
-**PROPOSAL — not confirmed:** Hold the attack button and drag to choose left slash, right slash, overhead or thrust, reducing conflict with camera swipes. Blocking stops most frontal damage and drains stamina; parrying is a tap just before impact that staggers the attacker; dodging costs stamina.
+**PROPOSAL — not confirmed:** Hold the attack button and drag to choose left slash, right slash, overhead or thrust, reducing conflict with camera swipes. Blocking stops most frontal damage and drains stamina; parrying is a tap just before impact that staggers the attacker.
 
-**TBD:** Weapon statistics, animation requirements, stamina values, hit detection, recovery windows and balancing.
+**TBD:** Weapon statistics, animation requirements, hit detection, recovery windows and balancing.
 
 ## No traditional skill tree
 
