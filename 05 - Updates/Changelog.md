@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-29 — Documentation gap-filling
+- Added project-wide agent instructions and documentation workflow rules.
+- Added a reference library structure and evaluation template; no external references have been adopted yet.
+- Added current-task, backlog, development-log and decision-log templates.
+- Updated the README index.
+- Clarified that drag-to-select attack directions remains a proposal in the village prototype checklist.
+
 ## 2026-12-29 — Documentation restructuring
 - Split the former all-in-one GDD into focused game-plan, design-reference, system and production documents.
 - Preserved confirmed rules, proposals and unresolved decisions in their relevant documents.
