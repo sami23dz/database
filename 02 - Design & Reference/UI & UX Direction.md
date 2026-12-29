@@ -13,6 +13,14 @@ This document records experience requirements implied by the current design. It 
 
 The exact camera distance, zoom limits, sensitivity, collision behavior and mobile-specific camera tuning remain TBD.
 
+## Combat controls and settings
+
+**CONFIRMED**
+- The sprint heavy attack uses the normal heavy-attack button by default while sprinting.
+- A setting lets players switch to a separate dedicated sprint-attack button.
+
+**TBD:** Exact mobile button placement, control presentation and equivalent desktop/controller mappings.
+
 ## Required player-facing information and interactions
 
 The game will eventually need ways for players to:
@@ -35,7 +43,7 @@ The game will eventually need ways for players to:
 - Aura interface.
 - Interaction prompts and dialogue presentation.
 - Notification rules.
-- Mobile controls.
+- Full mobile control layout.
 - Accessibility and settings.
 
 Mobile is the first target device. The interface should be designed and tested on a phone before assuming desktop layouts will translate well.
