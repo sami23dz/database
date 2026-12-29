@@ -11,9 +11,23 @@ The following player movement capabilities are planned:
 - Crouching.
 - Dash/dodge movement.
 
+### Stamina
+
+**CONFIRMED**
+- Sprinting consumes stamina.
+- Dodging and attacks do not consume stamina.
+
+**TBD**
+- Stamina capacity and sprint drain rate.
+- Stamina regeneration rate and conditions.
+- Whether stamina is used by any other actions (blocking remains a separate unresolved combat detail).
+- Whether sprinting is interrupted by combat, damage or other movement states.
+
+Do not assign stamina costs to dodge or attacks.
+
 The game will use custom character animations rather than the plain default Roblox animation set. Animation quality and consistency are part of the intended game feel.
 
-**TBD:** Exact movement speeds, acceleration, stamina interactions, sprint restrictions, dash distance/cooldown/cost, dodge invulnerability rules (if any), crouch use cases, jump behaviour, air control, slopes, swimming, fall handling and movement-state transitions.
+**TBD:** Exact movement speeds, acceleration, sprint restrictions, dash distance/cooldown, dodge invulnerability rules (if any), crouch use cases, jump behaviour, air control, slopes, swimming, fall handling and movement-state transitions.
 
 ## Traversal
 
