@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-29 — Player controls and input system approved
+- Added the approved Player Controls & Input System specification for the initial mobile and PC release.
+- Defined landscape-only mobile controls, Roblox-style floating movement joystick, camera touch ownership and independent multi-touch.
+- Specified directional attack gestures, fixed arrow taps, immediate threshold activation, thrust tap and automatic snap-back.
+- Defined reusable standard buttons, optional random attack input and default PC keyboard/mouse bindings.
+- Added shared input architecture, input-state rules, accessibility/customisation requirements, multiplayer validation requirements and acceptance tests.
+- Recorded the attack-control-as-camera-space concept as a future enhancement, excluded from initial implementation.
+- Updated the active gameplay implementation sequence.
+
 ## 2026-12-29 — Movement and camera direction
 - Confirmed three movement paces: walk, run (no stamina cost) and sprint (stamina-consuming); sprinting remains available during combat.
 - Confirmed the default sprint heavy-attack input: the normal heavy-attack button automatically triggers the sprint-specific heavy attack while sprinting.
