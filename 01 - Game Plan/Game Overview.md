@@ -34,6 +34,16 @@ The player is not told what kind of person they must become. They begin with lit
 - Explore a broad fantasy world with kingdoms, provinces, NPC events and player-driven conflicts.
 - Preserve earned character identity and progression across sessions.
 
+## Player goals
+
+The game supports immediate and long-term goals.
+
+**Immediate goals** may include training, earning money, completing a local mission, sparring, travelling, hunting creatures or accepting a contract.
+
+**Long-term goals** may include becoming a recognised knight, becoming a capable or famous mercenary, remaining an independent traveller, improving aura, visiting other kingdoms, participating in wars or pursuing a personal ambition.
+
+There is no single required final objective. Becoming a knight is an important milestone, not the end of the game.
+
 ## Core differentiators
 
 1. **Career choice without a mandatory career ladder:** Knight, mercenary and independent traveller are distinct paths.
