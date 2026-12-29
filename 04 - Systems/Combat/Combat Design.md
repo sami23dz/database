@@ -21,10 +21,11 @@ The sword is the current example: it may support broad or vertical slashes and a
 - Defensive actions are block, parry and dodge.
 - Dodging and attacks do not consume stamina.
 - Sprinting remains available during combat.
-- By default, pressing the normal heavy-attack button while sprinting automatically triggers a sprint-specific heavy attack.
+- Sprinting consumes stamina; when stamina reaches zero, the character immediately returns to normal running.
+- By default, pressing the normal heavy-attack button while actively sprinting automatically triggers a sprint-specific heavy attack. It does not trigger after sprinting has already stopped.
 - Players can change a setting to use a separate dedicated sprint-attack button instead.
 
-**Sprint heavy attack concept:** A forward-driving, lunge-style heavy attack that sends the enemy backward. Exact activation window, animation, range, hit behaviour, knockback strength and counterplay remain to be defined.
+**Sprint heavy attack concept:** The attack sends the enemy backward. A lunge-style movement/attack has been considered, but is not confirmed. Exact animation, range, hit behaviour, knockback strength and counterplay remain to be defined.
 
 **PROPOSAL — not confirmed:** Hold the attack button and drag to choose left slash, right slash, overhead or thrust, reducing conflict with camera swipes. Blocking stops most frontal damage and drains stamina; parrying is a tap just before impact that staggers the attacker.
 
