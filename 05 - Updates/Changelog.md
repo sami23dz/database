@@ -39,3 +39,12 @@
 ## Previous GDD history
 - **0.1 — 27 Dec 2026:** Initial concept GDD based on the creator's description. Recorded world structure, life paths, aura, combat philosophy, NPC approach, multiplayer model and open questions.
 - **0.2 — 27 Dec 2026:** Added decisions on mobile-first direction-based combat, sword-only launch, downed state and loss limits, PvP zones, aura awakening, growth, regeneration and mastery, starting sword, physical growth and the capable-fighter test.
+
+
+## 2026-12-29 — Project pivot: Combat Testbed
+- Re-scoped the active project from the full Untitled Knight RPG to a small standalone Roblox multiplayer combat test game.
+- Made combat the sole gameplay focus; the environment is a simple flat test space / Roblox Baseplate.
+- Marked the original RPG systems and world documents as archived reference rather than active implementation requirements.
+- Replaced the active combat direction-based attack input with conventional M1 basic attacks; learned techniques remain separate and are intended to be unlocked through training.
+- Recorded the grounded, readable combat direction and the goal of avoiding repetitive attack spam and exaggerated default air-combo conventions.
+- Replaced the RPG-wide implementation sequence with a combat-only development and playtesting sequence.

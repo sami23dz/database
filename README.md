@@ -1,38 +1,23 @@
 # Project Database
 
-Central source of truth for project documents. The latest approved version of each document lives here.
+Central source of truth for the current project. The latest approved version of each active document lives here.
 
-## Untitled Knight RPG (Roblox)
+## Current project: Combat Testbed
 
-A mobile-first, multiplayer medieval-fantasy action RPG. See the [Game Overview](01%20-%20Game%20Plan/Game%20Overview.md) for the current vision.
+A small standalone Roblox multiplayer game focused exclusively on developing and testing skill-based, grounded sword combat with real players. The environment is intentionally minimal (a flat Roblox test space). This is a learning and validation project before returning to the larger RPG concept.
 
-### Game plan
-- [Game Overview](01%20-%20Game%20Plan/Game%20Overview.md) — vision, pillars and core loops.
-- [Progression & Life Paths](01%20-%20Game%20Plan/Progression%20%26%20Life%20Paths.md) — villager, knight, mercenary and traveller progression.
-- [Open Decisions](01%20-%20Game%20Plan/Open%20Decisions.md) — unresolved design questions and risks.
-- [Decision Log](01%20-%20Game%20Plan/Decision%20Log.md) — significant decisions and their rationale.
-- [Glossary](01%20-%20Game%20Plan/Glossary.md) — shared terminology.
+Start here:
+- [Combat Testbed Scope](00 - Current Project/Combat Testbed Scope.md) — current purpose, scope, exclusions and success criteria.
+- [Combat Design](04 - Systems/Combat/Combat Design.md) — combat philosophy and mechanics.
+- [Player Controls & Input](04 - Systems/Controls/Player Controls & Input System.md) — device inputs and action mapping.
+- [Movement & Traversal](04 - Systems/Movement/Movement & Traversal.md) — movement that directly supports combat.
+- [Current Tasks](06 - To-Do/Current Tasks.md) — active implementation sequence.
+- [Development Roadmap](06 - To-Do/Development Roadmap.md) — testbed milestones.
+- [Changelog](05 - Updates/Changelog.md)
 
-### Design & reference
-- [Visual Direction](02%20-%20Design%20%26%20Reference/Visual%20Direction.md)
-- [UI & UX Direction](02%20-%20Design%20%26%20Reference/UI%20%26%20UX%20Direction.md)
-- [Reference Library](02%20-%20Design%20%26%20Reference/Reference%20Library.md) — evaluated external references and research notes.
+## Archived RPG concept
 
-### Systems
-- [Combat Design](04%20-%20Systems/Combat/Combat%20Design.md)
-- [Aura System](04%20-%20Systems/Aura/Aura%20System.md)
-- [World & Exploration](04%20-%20Systems/World/World%20%26%20Exploration.md)
-- [NPCs & Missions](04%20-%20Systems/NPC/NPCs%20%26%20Missions.md)
-- [Reputation & Morality](04%20-%20Systems/Progression/Reputation%20%26%20Morality.md)
-- [Multiplayer & Persistence](04%20-%20Systems/Multiplayer/Multiplayer%20%26%20Persistence.md)
-
-### Production
-- [Development Roadmap](06%20-%20To-Do/Development%20Roadmap.md)
-- [Village Prototype Plan](06%20-%20To-Do/Village%20Prototype%20Plan.md)
-- [Current Tasks](06%20-%20To-Do/Current%20Tasks.md) — active work.
-- [Backlog](06%20-%20To-Do/Backlog.md) — unprioritised ideas and future work.
-- [Changelog](05%20-%20Updates/Changelog.md)
-- [Development Log](05%20-%20Updates/Development%20Log.md) — experiments and development-session records.
+The original Untitled Knight RPG documents are retained as historical design material and possible future reference. They are not active requirements for the Combat Testbed. Do not implement RPG systems, world content or progression simply because those documents exist.
 
 ## Agent instructions
 
@@ -40,7 +25,7 @@ See [AGENTS.md](AGENTS.md) for project-wide documentation and implementation rul
 
 ## Repository conventions
 - Keep documents focused: one document should answer one main category of questions.
-- Update the relevant source document when a design decision changes; do not duplicate the same rule across files unless a short summary is necessary.
-- Preserve decision labels: **CONFIRMED**, **TBD** and **PROPOSAL**.
+- Update the relevant source document when a design decision changes; avoid duplicating rules.
+- Preserve **CONFIRMED**, **TBD** and **PROPOSAL** distinctions.
 - Do not turn TBD items or proposals into implementation requirements without approval.
 - Keep historical changes in Git history and record meaningful documentation changes in the changelog.
