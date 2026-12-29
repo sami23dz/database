@@ -2,7 +2,9 @@
 
 ## 2026-12-29 — Movement and camera direction
 - Confirmed three movement paces: walk, run (no stamina cost) and sprint (stamina-consuming); sprinting remains available during combat.
-- Recorded the sprint-then-attack heavy knockback/lunge as a proposal pending further design approval.
+- Confirmed the default sprint heavy-attack input: the normal heavy-attack button automatically triggers the sprint-specific heavy attack while sprinting.
+- Confirmed a Settings option to separate the sprint heavy attack onto its own button.
+- Recorded the sprint heavy attack concept as a forward-driving lunge that knocks the enemy backward; exact behaviour remains to be specified.
 - Confirmed sprinting consumes stamina, while dodging and attacks do not.
 - Recorded the confirmed third-person free-camera behaviour, with optional Roblox Shift Lock and no automatic enemy lock-on.
 - Added a Movement & Traversal system document covering the confirmed RPG-style movement direction, planned basic movement abilities, custom animations and rideable horses.
