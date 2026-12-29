@@ -5,8 +5,9 @@
 **CONFIRMED direction:** The game uses an RPG-style movement system rather than relying on the plain default Roblox character movement presentation.
 
 The following player movement capabilities are planned:
-- Walking and running.
-- Sprinting.
+- Walking.
+- Running at a standard pace without stamina consumption.
+- Sprinting at a higher pace; sprinting consumes stamina.
 - Jumping.
 - Crouching.
 - Dash/dodge movement.
@@ -24,6 +25,12 @@ The following player movement capabilities are planned:
 - Whether sprinting is interrupted by combat, damage or other movement states.
 
 Do not assign stamina costs to dodge or attacks.
+
+### Sprinting during combat
+
+**CONFIRMED:** Sprinting remains available during combat; entering combat does not automatically disable it.
+
+**PROPOSAL — sprint attack:** After sprinting, pressing the attack button may trigger a heavy forward-driving attack (a lunge-style attack) that knocks the enemy backward. This is not yet a fully specified or approved combat mechanic. Its activation window, animation, range, hit behaviour, counterplay and interaction with other combat states remain TBD.
 
 The game will use custom character animations rather than the plain default Roblox animation set. Animation quality and consistency are part of the intended game feel.
 
