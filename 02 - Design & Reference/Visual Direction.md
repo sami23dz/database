@@ -6,6 +6,12 @@
 
 The visual identity should support a world of villages, large cities, castles, provinces, ports, knights, mercenaries, travellers and supernatural aura. The desired result is a recognisable fantasy world, not a purely realistic historical simulation.
 
+## Animation direction
+
+**CONFIRMED:** The game will use custom character animations rather than the plain default Roblox animation set.
+
+Custom animation is expected to cover core movement and other character actions. Exact animation style, rig requirements, animation list, blending and production pipeline remain TBD.
+
 ## Key visual subjects
 
 These subjects should eventually receive concept-art references:
@@ -17,6 +23,7 @@ These subjects should eventually receive concept-art references:
 - Creatures inhabiting the wider world.
 - Aura in awakened, rough, refined and actively used states.
 - Large-scale kingdom events and conflicts.
+- Horses and mounted travel.
 
 ## Aura readability
 
@@ -31,7 +38,7 @@ The final visual language is TBD. Effects must communicate aura intensity and co
 - Character proportions.
 - Environment detail level and material style.
 - Lighting approach.
-- Animation style.
+- Detailed animation style and animation references.
 - Visual-effects language.
 - Performance budgets.
 
