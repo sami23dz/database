@@ -6,6 +6,8 @@
 - Confirmed a Settings option to separate the sprint heavy attack onto its own button.
 - Recorded the sprint heavy attack concept as a forward-driving lunge that knocks the enemy backward; exact behaviour remains to be specified.
 - Confirmed sprinting consumes stamina, while dodging and attacks do not.
+- Confirmed that reaching zero stamina immediately ends sprinting and switches the character back to normal running.
+- Clarified that the sprint heavy attack requires active sprinting at the moment of input; no post-sprint grace window applies. Lunge-style movement remains unconfirmed.
 - Recorded the confirmed third-person free-camera behaviour, with optional Roblox Shift Lock and no automatic enemy lock-on.
 - Added a Movement & Traversal system document covering the confirmed RPG-style movement direction, planned basic movement abilities, custom animations and rideable horses.
 - Recorded horses as a map-traversal feature in the world design.
