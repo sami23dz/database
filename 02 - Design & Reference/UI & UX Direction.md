@@ -1,0 +1,30 @@
+# UI & UX Direction
+
+This document records experience requirements implied by the current design. It does not define a finished interface.
+
+## Required player-facing information and interactions
+
+The game will eventually need ways for players to:
+- Identify and interact with NPCs.
+- Understand available missions, contracts and royal orders.
+- See their current affiliation and status.
+- Track fame and morality.
+- Understand aura and its separate properties once awakened.
+- Access travel options at docks.
+- Understand important world events and participation opportunities.
+- Manage character information and progression.
+
+## Decisions still open
+
+- HUD layout.
+- Inventory and equipment interface.
+- Quest log.
+- Map and travel interface.
+- Character sheet.
+- Aura interface.
+- Interaction prompts and dialogue presentation.
+- Notification rules.
+- Mobile controls.
+- Accessibility and settings.
+
+Mobile is the first target device. The interface should be designed and tested on a phone before assuming desktop layouts will translate well.
