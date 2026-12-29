@@ -1,16 +1,38 @@
-# database
+# Project Database
 
-Storage for project documents, so the latest version is always here instead of in downloaded files.
+Central source of truth for project documents. The latest approved version of each document lives here.
 
-## Contents
+## Untitled Knight RPG (Roblox)
 
-| Project | Document | Version | Updated |
-|---|---|---|---|
-| Untitled Knight RPG (Roblox) | [Game Design Document](knight-rpg/GDD.md) | 0.2 | 27 Dec 2026 |
-| Untitled Knight RPG (Roblox) | [Village prototype plan](knight-rpg/PROTOTYPE.md) | 0.1 | 27 Dec 2026 |
+A mobile-first, multiplayer medieval-fantasy action RPG. See the [Game Overview](01%20-%20Game%20Plan/Game%20Overview.md) for the current vision.
 
-## How it's organised
+### Game plan
+- [Game Overview](01%20-%20Game%20Plan/Game%20Overview.md) — vision, pillars and core loops.
+- [Progression & Life Paths](01%20-%20Game%20Plan/Progression%20%26%20Life%20Paths.md) — villager, knight, mercenary and traveller progression.
+- [Open Decisions](01%20-%20Game%20Plan/Open%20Decisions.md) — unresolved design questions and risks.
+- [Glossary](01%20-%20Game%20Plan/Glossary.md) — shared terminology.
 
-- One folder per project, named in `lowercase-with-dashes`.
-- One file per document. Update it in place; older versions stay in the Git history.
-- Add new documents to the table above.
+### Design & reference
+- [Visual Direction](02%20-%20Design%20%26%20Reference/Visual%20Direction.md)
+- [UI & UX Direction](02%20-%20Design%20%26%20Reference/UI%20%26%20UX%20Direction.md)
+
+### Systems
+- [Combat Design](04%20-%20Systems/Combat/Combat%20Design.md)
+- [Aura System](04%20-%20Systems/Aura/Aura%20System.md)
+- [World & Exploration](04%20-%20Systems/World/World%20%26%20Exploration.md)
+- [NPCs & Missions](04%20-%20Systems/NPC/NPCs%20%26%20Missions.md)
+- [Reputation & Morality](04%20-%20Systems/Progression/Reputation%20%26%20Morality.md)
+- [Multiplayer & Persistence](04%20-%20Systems/Multiplayer/Multiplayer%20%26%20Persistence.md)
+
+### Production
+- [Development Roadmap](06%20-%20To-Do/Development%20Roadmap.md)
+- [Village Prototype Plan](06%20-%20To-Do/Village%20Prototype%20Plan.md)
+- [Changelog](05%20-%20Updates/Changelog.md)
+
+## Repository conventions
+
+- Keep documents focused: one document should answer one main category of questions.
+- Update the relevant source document when a design decision changes; do not duplicate the same rule across files unless a short summary is necessary.
+- Preserve decision labels: **CONFIRMED**, **TBD** and **PROPOSAL**.
+- Do not turn TBD items or proposals into implementation requirements without approval.
+- Keep historical changes in Git history and record meaningful documentation changes in the changelog.
