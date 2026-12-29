@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-12-29 — Movement and camera direction
+- Confirmed three movement paces: walk, run (no stamina cost) and sprint (stamina-consuming); sprinting remains available during combat.
+- Confirmed the default sprint heavy-attack input: the normal heavy-attack button automatically triggers the sprint-specific heavy attack while sprinting.
+- Confirmed a Settings option to separate the sprint heavy attack onto its own button.
+- Confirmed the sprint heavy attack sends the enemy backward; a lunge-style movement/attack has been considered but is not confirmed.
+- Confirmed sprinting consumes stamina, while dodging and attacks do not.
+- Confirmed that reaching zero stamina immediately ends sprinting and switches the character back to normal running.
+- Confirmed stamina regeneration begins after a very brief delay when sprinting stops, then continues during any non-sprinting state or activity, including walking, standing still and crouching; the exact delay and regeneration rate remain TBD.
+- Clarified that the sprint heavy attack requires active sprinting at the moment of input; no post-sprint grace window applies.
+- Recorded the confirmed third-person free-camera behaviour, with optional Roblox Shift Lock and no automatic enemy lock-on.
+- Added a Movement & Traversal system document covering the confirmed RPG-style movement direction, planned basic movement abilities, custom animations and rideable horses.
+- Recorded horses as a map-traversal feature in the world design.
+- Updated the visual direction and active documentation tasks.
+
+## 2026-12-29 — Documentation gap-filling
+- Added project-wide agent instructions and documentation workflow rules.
+- Added a reference library structure and evaluation template; no external references have been adopted yet.
+- Added current-task, backlog, development-log and decision-log templates.
+- Updated the README index.
+- Clarified that drag-to-select attack directions remains a proposal in the village prototype checklist.
+
 ## 2026-12-29 — Documentation restructuring
 - Split the former all-in-one GDD into focused game-plan, design-reference, system and production documents.
 - Preserved confirmed rules, proposals and unresolved decisions in their relevant documents.

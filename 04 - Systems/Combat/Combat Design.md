@@ -19,10 +19,17 @@ The sword is the current example: it may support broad or vertical slashes and a
 - Combat is designed mobile-first.
 - Attacks are direction-based.
 - Defensive actions are block, parry and dodge.
+- Dodging and attacks do not consume stamina.
+- Sprinting remains available during combat.
+- Sprinting consumes stamina; when stamina reaches zero, the character immediately returns to normal running.
+- By default, pressing the normal heavy-attack button while actively sprinting automatically triggers a sprint-specific heavy attack. It does not trigger after sprinting has already stopped.
+- Players can change a setting to use a separate dedicated sprint-attack button instead.
 
-**PROPOSAL — not confirmed:** Hold the attack button and drag to choose left slash, right slash, overhead or thrust, reducing conflict with camera swipes. Blocking stops most frontal damage and drains stamina; parrying is a tap just before impact that staggers the attacker; dodging costs stamina.
+**Sprint heavy attack concept:** The attack sends the enemy backward. A lunge-style movement/attack has been considered, but is not confirmed. Exact animation, range, hit behaviour, knockback strength and counterplay remain to be defined.
 
-**TBD:** Weapon statistics, animation requirements, stamina values, hit detection, recovery windows and balancing.
+**PROPOSAL — not confirmed:** Hold the attack button and drag to choose left slash, right slash, overhead or thrust, reducing conflict with camera swipes. Blocking stops most frontal damage and drains stamina; parrying is a tap just before impact that staggers the attacker.
+
+**TBD:** Weapon statistics, animation requirements, hit detection, recovery windows, heavy-attack rules and balancing.
 
 ## No traditional skill tree
 
