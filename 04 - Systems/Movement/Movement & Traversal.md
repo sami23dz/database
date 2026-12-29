@@ -1,0 +1,35 @@
+# Movement & Traversal
+
+## Design status
+
+**CONFIRMED direction:** The game uses an RPG-style movement system rather than relying on the plain default Roblox character movement presentation.
+
+The following player movement capabilities are planned:
+- Walking and running.
+- Sprinting.
+- Jumping.
+- Crouching.
+- Dash/dodge movement.
+
+The game will use custom character animations rather than the plain default Roblox animation set. Animation quality and consistency are part of the intended game feel.
+
+**TBD:** Exact movement speeds, acceleration, stamina interactions, sprint restrictions, dash distance/cooldown/cost, dodge invulnerability rules (if any), crouch use cases, jump behaviour, air control, slopes, swimming, fall handling and movement-state transitions.
+
+## Traversal
+
+### Horses
+
+**CONFIRMED direction:** Horses are a rideable traversal system. Players can ride horses to travel across the map more easily.
+
+**TBD:** Horse availability and ownership, mounting/dismounting, controls, speed, stamina, terrain handling, combat while mounted, horse health, persistence, customisation and whether horses can be obtained, rented or summoned.
+
+## Animation requirements
+
+- Core movement states require custom animations.
+- Movement animations should transition coherently rather than snapping between unrelated states.
+- Combat and mounted animations should be designed as related but distinct animation sets.
+- Exact animation list, rig requirements, blending rules and production pipeline remain TBD.
+
+## Open questions
+
+Movement tuning and traversal rules must be defined before implementation. Do not invent numeric values or special movement abilities without approval.
