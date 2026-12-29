@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-29 — Movement and camera direction
+- Recorded the confirmed third-person free-camera behaviour, with optional Roblox Shift Lock and no automatic enemy lock-on.
+- Added a Movement & Traversal system document covering the confirmed RPG-style movement direction, planned basic movement abilities, custom animations and rideable horses.
+- Recorded horses as a map-traversal feature in the world design.
+- Updated the visual direction and active documentation tasks.
+
 ## 2026-12-29 — Documentation gap-filling
 - Added project-wide agent instructions and documentation workflow rules.
 - Added a reference library structure and evaluation template; no external references have been adopted yet.
