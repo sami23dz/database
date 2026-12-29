@@ -17,6 +17,7 @@ The following player movement capabilities are planned:
 **CONFIRMED**
 - Sprinting consumes stamina.
 - Dodging and attacks do not consume stamina.
+- When stamina reaches zero, sprinting stops immediately and the character switches back to normal running. There is no gradual slowdown.
 
 **TBD**
 - Stamina capacity and sprint drain rate.
@@ -30,12 +31,13 @@ Do not assign stamina costs to dodge or attacks.
 
 **CONFIRMED**
 - Sprinting remains available during combat; entering combat does not automatically disable it.
-- The sprint heavy attack uses the normal heavy-attack button by default. When the player is sprinting and presses that button, it automatically triggers the sprint-specific heavy attack.
+- The sprint heavy attack uses the normal heavy-attack button by default. When the player is actively sprinting and presses that button, it automatically triggers the sprint-specific heavy attack.
 - A Settings option allows players to separate this into a dedicated sprint-attack button instead of using the normal heavy-attack button.
+- The sprint heavy attack only triggers while the player is actively sprinting at the moment the button is pressed; there is no post-sprint grace window.
 
-**ATTACK CONCEPT:** The sprint heavy attack is a forward-driving, lunge-style heavy attack that sends the enemy backward.
+**ATTACK CONCEPT:** The sprint heavy attack sends the enemy backward. A lunge-style movement/attack has been considered, but whether it is included is not confirmed.
 
-**TBD:** The exact sprint activation/eligibility window, animation, range, hit behaviour, knockback strength, counterplay and interactions with other combat states. The separate-button setting's exact control layout also remains TBD.
+**TBD:** The exact animation, range, hit behaviour, knockback strength, counterplay and interactions with other combat states. The separate-button setting's exact control layout also remains TBD.
 
 The game will use custom character animations rather than the plain default Roblox animation set. Animation quality and consistency are part of the intended game feel.
 
