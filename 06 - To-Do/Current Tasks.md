@@ -3,10 +3,11 @@
 This file tracks active work only. Move deferred or unapproved ideas to Backlog.md.
 
 ## Documentation audit
-- [ ] Resolve camera perspective and core camera behaviour.
 - [ ] Define the first playable release and its acceptance criteria.
 - [ ] Resolve the combat input model, including the attack-direction proposal.
 - [ ] Define mobile control and HUD direction.
+- [ ] Detail movement rules and tune the confirmed movement abilities.
+- [ ] Clarify horse acquisition, riding controls and mounted gameplay.
 - [ ] Clarify aura property definitions and awakening failure behaviour.
 - [ ] Identify the first set of visual and gameplay references.
 - [ ] Review progression and path-switching rules.
