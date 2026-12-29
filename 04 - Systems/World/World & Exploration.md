@@ -13,6 +13,12 @@ Each kingdom has its own large, continuous map. A kingdom map contains a main ci
 
 The number of kingdoms, province count, map dimensions and travel distances are TBD.
 
+## Land traversal
+
+**CONFIRMED direction:** Horses are rideable and intended to make travelling across the map easier.
+
+The detailed horse system is documented in [Movement & Traversal](../Movement/Movement%20&%20Traversal.md). Horse availability, ownership, acquisition, controls and mounted gameplay remain TBD.
+
 ## Inter-kingdom travel
 
 To reach another kingdom, the player must travel to the appropriate coastal boundary and use a dock or port.
