@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-29 — Movement and camera direction
+- Confirmed sprinting consumes stamina, while dodging and attacks do not.
 - Recorded the confirmed third-person free-camera behaviour, with optional Roblox Shift Lock and no automatic enemy lock-on.
 - Added a Movement & Traversal system document covering the confirmed RPG-style movement direction, planned basic movement abilities, custom animations and rideable horses.
 - Recorded horses as a map-traversal feature in the world design.
