@@ -22,19 +22,24 @@ The following player movement capabilities are planned:
 - Stamina capacity and sprint drain rate.
 - Stamina regeneration rate and conditions.
 - Whether stamina is used by any other actions (blocking remains a separate unresolved combat detail).
-- Whether sprinting is interrupted by combat, damage or other movement states.
+- Sprint interruption rules caused by damage or other movement states.
 
 Do not assign stamina costs to dodge or attacks.
 
 ### Sprinting during combat
 
-**CONFIRMED:** Sprinting remains available during combat; entering combat does not automatically disable it.
+**CONFIRMED**
+- Sprinting remains available during combat; entering combat does not automatically disable it.
+- The sprint heavy attack uses the normal heavy-attack button by default. When the player is sprinting and presses that button, it automatically triggers the sprint-specific heavy attack.
+- A Settings option allows players to separate this into a dedicated sprint-attack button instead of using the normal heavy-attack button.
 
-**PROPOSAL — sprint attack:** After sprinting, pressing the attack button may trigger a heavy forward-driving attack (a lunge-style attack) that knocks the enemy backward. This is not yet a fully specified or approved combat mechanic. Its activation window, animation, range, hit behaviour, counterplay and interaction with other combat states remain TBD.
+**ATTACK CONCEPT:** The sprint heavy attack is a forward-driving, lunge-style heavy attack that sends the enemy backward.
+
+**TBD:** The exact sprint activation/eligibility window, animation, range, hit behaviour, knockback strength, counterplay and interactions with other combat states. The separate-button setting's exact control layout also remains TBD.
 
 The game will use custom character animations rather than the plain default Roblox animation set. Animation quality and consistency are part of the intended game feel.
 
-**TBD:** Exact movement speeds, acceleration, sprint restrictions, dash distance/cooldown, dodge invulnerability rules (if any), crouch use cases, jump behaviour, air control, slopes, swimming, fall handling and movement-state transitions.
+**TBD:** Exact movement speeds, acceleration, dash distance/cooldown, dodge invulnerability rules (if any), crouch use cases, jump behaviour, air control, slopes, swimming, fall handling and movement-state transitions.
 
 ## Traversal
 
