@@ -4,11 +4,11 @@
 - Confirmed three movement paces: walk, run (no stamina cost) and sprint (stamina-consuming); sprinting remains available during combat.
 - Confirmed the default sprint heavy-attack input: the normal heavy-attack button automatically triggers the sprint-specific heavy attack while sprinting.
 - Confirmed a Settings option to separate the sprint heavy attack onto its own button.
-- Recorded the sprint heavy attack concept as a forward-driving lunge that knocks the enemy backward; exact behaviour remains to be specified.
+- Confirmed the sprint heavy attack sends the enemy backward; a lunge-style movement/attack has been considered but is not confirmed.
 - Confirmed sprinting consumes stamina, while dodging and attacks do not.
 - Confirmed that reaching zero stamina immediately ends sprinting and switches the character back to normal running.
-- Confirmed stamina regeneration begins after a very brief delay when sprinting stops; the exact delay and regeneration rate remain TBD.
-- Clarified that the sprint heavy attack requires active sprinting at the moment of input; no post-sprint grace window applies. Lunge-style movement remains unconfirmed.
+- Confirmed stamina regeneration begins after a very brief delay when sprinting stops, and continues while walking or standing still; the exact delay and regeneration rate remain TBD.
+- Clarified that the sprint heavy attack requires active sprinting at the moment of input; no post-sprint grace window applies.
 - Recorded the confirmed third-person free-camera behaviour, with optional Roblox Shift Lock and no automatic enemy lock-on.
 - Added a Movement & Traversal system document covering the confirmed RPG-style movement direction, planned basic movement abilities, custom animations and rideable horses.
 - Recorded horses as a map-traversal feature in the world design.
