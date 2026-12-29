@@ -18,10 +18,12 @@ The following player movement capabilities are planned:
 - Sprinting consumes stamina.
 - Dodging and attacks do not consume stamina.
 - When stamina reaches zero, sprinting stops immediately and the character switches back to normal running. There is no gradual slowdown.
+- Stamina regeneration begins after a very brief delay once sprinting stops.
 
 **TBD**
+- Exact duration of the regeneration delay.
 - Stamina capacity and sprint drain rate.
-- Stamina regeneration rate and conditions.
+- Stamina regeneration rate after the delay.
 - Whether stamina is used by any other actions (blocking remains a separate unresolved combat detail).
 - Sprint interruption rules caused by damage or other movement states.
 
