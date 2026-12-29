@@ -1,81 +1,90 @@
 # Combat Design
 
-## Combat philosophy
+**Status:** Active design document for the Combat Testbed.
 
-Combat should reward the player's own ability rather than relying on a conventional skill tree that unlocks a fixed list of attacks.
+## 1. Combat philosophy
 
-Weapons have different attack characteristics and patterns. Performance depends on how well players execute, combine and choose from the attacks available to them.
+Combat should be skillful, readable and grounded in the context of a stylised Roblox sword-fighting game. Winning should depend substantially on player decisions and execution, not simply on repeatedly pressing attack or rotating through cooldowns.
 
-A player who understands the combat system should be able to defeat multiple weaker opponents and, with sufficient skill, challenge opponents with aura. Fighting aura users should remain considerably more difficult for a character without aura.
+The testbed exists to discover whether this philosophy works in actual multiplayer play. Design assumptions must be validated with players.
 
-## Weapon identity
+## 2. Confirmed direction
 
-Different weapon categories should feel distinct through handling and available attacks.
+- Sword is the initial and only weapon for the testbed.
+- Basic M1 attacks are the foundation of ordinary sword combat.
+- Additional techniques are intended to be learned through training.
+- Basic swordplay must remain useful after techniques are unlocked; techniques must not make M1 irrelevant.
+- Combat should emphasise timing, awareness, positioning, defence and choosing appropriate attacks.
+- The intended feel is grounded and readable rather than built around exaggerated air-combo conventions.
+- Repetitive ranged attacks and attacks that can be spammed without meaningful risk should not define the combat identity.
+- Combat is developed and tested with real players in a simple flat environment.
 
-The sword is the current example: it may support broad or vertical slashes and attacks from different angles. This is an illustration of weapon-specific variety, not a final move list.
+## 3. Basic attacks and techniques
 
-**CONFIRMED**
-- The first release and prototype use the sword only. Other weapons come later.
-- Combat is designed mobile-first.
-- Attacks are direction-based.
-- Defensive actions are block, parry and dodge.
-- Dodging and attacks do not consume stamina.
-- Sprinting remains available during combat.
-- Sprinting consumes stamina; when stamina reaches zero, the character immediately returns to normal running.
-- By default, pressing the normal heavy-attack button while actively sprinting automatically triggers a sprint-specific heavy attack. It does not trigger after sprinting has already stopped.
-- Players can change a setting to use a separate dedicated sprint-attack button instead.
+### Basic M1 attacks
+M1 is the standard basic attack input. It is the foundation of sword fighting, not a disposable starter move.
 
-**Sprint heavy attack concept:** The attack sends the enemy backward. A lunge-style movement/attack has been considered, but is not confirmed. Exact animation, range, hit behaviour, knockback strength and counterplay remain to be defined.
+**TBD**
+- Number and structure of attacks in the basic chain.
+- Whether repeated presses, timed presses or held input advance the chain.
+- Input buffering, interruption, recovery and combo reset behaviour.
+- Whether attacks vary by movement state, distance or context.
+- How the attack chain can be defended against or punished.
 
-**PROPOSAL — not confirmed:** Hold the attack button and drag to choose left slash, right slash, overhead or thrust, reducing conflict with camera swipes. Blocking stops most frontal damage and drains stamina; parrying is a tap just before impact that staggers the attacker.
+### Learned techniques
+Additional sword techniques are intended to be unlocked through training.
 
-**TBD:** Weapon statistics, animation requirements, hit detection, recovery windows, heavy-attack rules and balancing.
+**Design requirement:** A learned technique should add a meaningful option or tactical decision, not simply become a stronger attack that replaces basic swordplay.
 
-## No traditional skill tree
+**TBD**
+- Initial technique list.
+- Training and unlock requirements.
+- How techniques are activated and whether they use cooldowns, resources or other restrictions.
+- Their attack properties, counterplay and balance.
+- Whether techniques are available in a fixed loadout or selected before a fight.
 
-- Weapons define the kinds of attacks they can perform.
-- Players develop skill by learning and executing the combat system.
-- Attributes and aura can improve performance but do not replace execution.
-- Winning difficult encounters should depend on more than accumulated progression.
+## 4. Grounded combat direction
 
-## Relationship between combat and aura
+The combat should communicate physical actions clearly. Avoid treating launch attacks and extended air combos as default ways to create depth. Avoid generic ranged slash spam as a substitute for close-range swordsmanship.
 
-| Layer | Without aura | With aura |
-|---|---|---|
-| Weapon attacks | Ordinary weapon capabilities | Existing attacks can be enhanced and gain aura effects |
-| Effective reach | Limited by weapon and ordinary attack design | Certain attacks can extend beyond physical reach |
-| Physical capability | Ordinary physical development | Aura can enhance speed, strength and durability |
-| Ranged effects | Ordinary weapon capabilities | Aura can create projected attacks or enhance projectiles |
+This does not prohibit every stylised or supernatural mechanic in any future project; it defines the current testbed's direction. The testbed has no aura or supernatural combat system.
 
-Aura should amplify combat, not turn every weapon into the same generic magic tool.
+## 5. Defence and movement
 
-## Balance principles
+Defensive and movement mechanics are part of combat, but their exact rules are not yet approved.
 
-- Higher progression should provide meaningful advantages without making execution irrelevant.
-- Aura should be powerful, but a non-aura player should not be automatically helpless in every encounter.
-- The difference between new and veteran aura users should come from several properties, not one level number.
-- Weapon identity should remain readable after aura is introduced.
+**TBD**
+- Block behaviour and restrictions.
+- Parry timing, success and failure outcomes.
+- Dodge movement, invulnerability (if any), recovery and counterplay.
+- Stamina or other resource use.
+- Attack interruption, stagger, hitstun and recovery.
+- Lock-on or target assistance, if any.
+- Sprint and heavy-attack interactions in the testbed.
 
-## Downed state and defeat
+Do not carry over RPG-specific assumptions automatically. Define only what is needed for the combat testbed.
 
-**CONFIRMED**
-- At 0 health, a player drops to the floor. Anyone can finish them.
-- If nobody finishes them within 30 seconds, they get up with low health.
-- A finished player respawns and loses some fame and money. A downed player who gets up loses neither.
-- One defeat takes at most 5% of carried money and a small amount of fame.
-- One player can take from the same victim only once a day.
+## 6. Multiplayer and hit resolution
 
-**PROPOSAL:** Spars and training cost nothing; fame and money never go below zero.
+The client may provide responsive input and visual feedback, but must not be trusted to decide authoritative hits, damage or combat state.
 
-## PvP rules
+**TBD**
+- Hitbox / hit detection approach.
+- Server validation and timing model.
+- Attack request validation and rate limits.
+- Handling latency, simultaneous hits, interruption and conflicting actions.
+- Respawn and arena reset behaviour.
 
-**CONFIRMED**
-- PvP is allowed everywhere outside towns.
-- Inside towns there is no open PvP, only duels.
-- New players are protected until they reach a set fame level. Protection ends early if they attack someone.
+## 7. Balance and playtesting principles
 
-**TBD:** New-player protection threshold and further rules for duels, abuse prevention and edge cases.
+- Test with multiple players, not only against stationary dummies.
+- Check whether attacks are readable and whether defenders have meaningful responses.
+- Look for dominant repetitive strategies and low-risk spam.
+- Test different skill levels and latency conditions.
+- Distinguish a mechanic that is difficult to use from one that is difficult to master.
+- Record observations before changing values; avoid balancing from isolated impressions.
+- Prefer clear counterplay over arbitrary cooldowns or excessive restrictions.
 
-## Open combat questions
+## 8. Open design work
 
-See [Open Decisions](../../01%20-%20Game%20Plan/Open%20Decisions.md) for unresolved stamina, posture, neutral-NPC, hit-detection and balancing questions.
+The next design work should define the basic M1 chain and its interaction with movement, defence, hit resolution and recovery. Then define the first learned techniques and how training unlocks them. Exact values should be set through controlled playtesting rather than guessed in advance.
