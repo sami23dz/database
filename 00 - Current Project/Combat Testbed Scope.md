@@ -1,73 +1,42 @@
-# Combat Testbed — Current Project Scope
+# Current Project — Combat Test Game
 
-**Status:** CONFIRMED PROJECT DIRECTION  
-**Project type:** Small standalone Roblox multiplayer combat test game  
-**Purpose:** Develop, test and validate the combat experience with real players before returning to the larger Untitled Knight RPG.
+**Status:** Confirmed project direction  
+**Platform:** Roblox  
+**Purpose:** Build a small game to develop and test gameplay systems with friends and real players before returning to the larger RPG project.
 
-## 1. Why this project exists
+## What this project is
+A deliberately small multiplayer testing game. It exists to let the owner learn the Roblox development workflow and evaluate mechanics in real play, without the complexity of an open-world RPG.
 
-The original RPG concept is too large for a first Roblox game. This testbed isolates the most important and technically demanding part: player-versus-player combat.
+The world can be a default flat Baseplate. The environment, UI and supporting features should stay minimal unless they are needed to test the systems.
 
-This is not the first release of the RPG, a vertical slice of its world, or a commitment to preserve every RPG feature. It is a focused development and learning project. Combat systems that prove successful may later be adapted for the RPG; they are not automatically guaranteed to transfer unchanged.
+## Immediate scope: basic sword M1
+The current task is only the foundation of a normal sword attack:
 
-## 2. Current scope
+1. **Weapon:** a simple sword model with a usable grip and correct attachment to the character.
+2. **Animation:** a readable, convincing attack animation.
+3. **VFX and SFX:** restrained swing and impact feedback.
+4. **Implementation:** input, animation playback, attack timing, hit detection, damage, replication and server validation.
 
-**The game is about combat, and nothing else is required to make it a complete test session.**
+The visible production pieces are the weapon, animation, VFX and SFX. The implementation is the underlying system that makes them work correctly.
 
-- Players can enter a simple arena and fight one another.
-- The environment can use a plain Roblox Baseplate / flat test space.
-- The first weapon is the sword.
-- The main work is combat feel, inputs, movement in combat, defence, hit detection, animation, networking, feedback and balance.
-- Friends and other real players are the primary way to test whether the system is understandable, fair and enjoyable.
-- Temporary test interfaces or basic match/session handling may be added only when needed to run combat tests.
+Build and validate one complete attack first. Do not design or implement a full combo chain until the first attack works well.
 
-## 3. Explicitly out of scope
+## Explicitly excluded for now
+- Aura or supernatural systems.
+- Skills, special moves or training/unlock systems.
+- RPG progression, levels, classes, quests, economy, fame or morality.
+- Open-world maps, kingdoms, villages, NPCs, lore or story.
+- Extra weapons, game modes or unrelated content.
 
-Do not build these as part of the testbed unless the project owner explicitly brings them back into scope:
+These are not planned work for the current test game. Do not bring them into the design unless the owner explicitly changes the scope.
 
-- Open world, kingdoms, villages or exploration.
-- RPG progression, character levels, life paths, fame, morality or economy.
-- Aura and supernatural progression.
-- NPC societies, quests, missions, contracts or dialogue.
-- Horses, traversal content, equipment collection or large inventories.
-- Lore, story campaigns or large-scale world content.
-- Custom environments and elaborate world art.
+## Working approach
+- Work on one small system at a time.
+- Discuss and confirm design before implementing uncertain mechanics.
+- Keep the first test environment simple.
+- Test with real players; do not rely on solo testing for multiplayer behaviour.
+- Prioritise responsiveness, readable motion, reliable hit registration and fair results.
+- Keep documentation short and only create or update files that are needed for the current task.
 
-The old RPG documents remain in the repository as archived design history and future reference. They are not active requirements for this testbed.
-
-## 4. Combat design direction
-
-**Confirmed direction**
-- Combat should reward player skill rather than repetitive button or cooldown spam.
-- The sword is the initial weapon.
-- Basic M1 attacks form the foundation of ordinary sword fighting.
-- Additional techniques are intended to be learned through training, rather than replacing basic swordplay.
-- The combat should feel grounded and readable. Avoid defaulting to exaggerated air-combo conventions or generic ranged attack spam.
-- Combat must be tested with actual players, not judged only by how it reads in a design document.
-
-**Not yet specified**
-- Exact M1 combo structure, timing, recovery and interruption rules.
-- The final set of learned techniques and how each is executed.
-- Block, parry, dodge and other defensive interactions.
-- Hit detection and server-authoritative combat rules.
-- Movement and camera behaviour during combat.
-- Damage, stun, posture, knockback and other combat values.
-- Match format, spawn rules and round structure.
-
-Do not invent these details and label them confirmed. Define and approve them in the relevant system documents before implementation.
-
-## 5. Development principles
-
-1. Build one complete combat interaction at a time.
-2. Keep the environment deliberately simple so it does not distract from combat testing.
-3. Prioritise responsiveness, readability, fairness and exploit resistance.
-4. Test with multiple real players early; solo testing is insufficient for multiplayer combat.
-5. Record observed problems and adjust the design based on evidence.
-6. Avoid polishing unrelated systems or creating content that does not improve combat testing.
-7. Do not return to RPG production until the owner is satisfied with the combat foundation.
-
-## 6. Success criteria
-
-The testbed is successful when players can understand and use the combat system, fights reward decisions and execution rather than spam, attacks and defences behave consistently under multiplayer conditions, and repeated sessions with real players reveal no unresolved foundational problems that block further development.
-
-The owner decides when the combat foundation is satisfactory. No arbitrary percentage or feature count defines completion.
+## Later direction
+After the first M1 is complete and tested, the owner will decide what to add next. Do not assume a combo chain, defence system, skills or other mechanics are approved in advance.
